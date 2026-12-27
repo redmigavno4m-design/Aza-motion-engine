@@ -8,6 +8,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_library(aza_core
     Engine/Core/Engine.cpp
     Engine/Math/Vec3.cpp
+    Engine/Renderer/WorldRenderer/RenderGraph.cpp
 )
 
 target_include_directories(aza_core PUBLIC

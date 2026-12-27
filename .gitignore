@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+.gradle/
+.externalNativeBuild/
+.cxx/
+*.o
+*.a
+*.so
+*.apk
+*.aab
+.idea/
+.vscode/

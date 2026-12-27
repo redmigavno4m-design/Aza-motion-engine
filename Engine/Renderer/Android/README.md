@@ -1,18 +1,15 @@
-# AZA MOTION Android Renderer
+# Android EGL backend - v0.3.0
 
-Backend: EGL + OpenGL ES 3.x
+The GPU probe attempts to create an EGL ES3 Pbuffer context
+from the current Android process.
 
-Responsibilities:
-- EGL display and context management
-- OpenGL ES capability detection
-- GPU vendor and renderer detection
-- Shader compilation and diagnostics
-- Framebuffer management
-- Resource lifecycle
+It reports:
+- EGL version
+- GL vendor
+- GL renderer
+- OpenGL ES version
+- GLSL version
+- Vertex and fragment shader compilation
 
-Important:
-Headers being installed does not prove that an EGL display
-or GLES context can be created from the current Termux session.
-
-A native Android window integration is required for actual
-on-screen rendering.
+A Pbuffer is an offscreen surface. It does not display a window.
+On-screen rendering requires an Android Surface supplied by an app.

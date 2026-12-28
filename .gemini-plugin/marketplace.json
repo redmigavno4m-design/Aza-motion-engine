@@ -1,0 +1,34 @@
+{
+  "name": "aza-night-engine-marketplace",
+  "owner": {
+    "name": "Aza"
+  },
+  "metadata": {
+    "description": "Aza Night Engine — pure-code dark nocturnal, liminal, and horror-comedy 9:16 video studio driven by deterministic window.render(t), HTML/Canvas, Node.js 20+, Python, C++20, and ffmpeg (-14 LUFS).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aza-motion-studio",
+      "source": "./plugin",
+      "description": "Aza's code-first motion & horror cinema pipeline (no AI video models, no Blender) with deterministic frame capture, sound design, and -14 LUFS loudness mastering.",
+      "version": "1.0.0",
+      "category": "media-production",
+      "tags": [
+        "aza",
+        "night-horror",
+        "liminal",
+        "canvas",
+        "cpp20",
+        "ffmpeg",
+        "nodejs",
+        "python",
+        "lufs",
+        "9x16"
+      ],
+      "skills": [
+        "./plugin/skills/aza-motion-studio"
+      ]
+    }
+  ]
+}

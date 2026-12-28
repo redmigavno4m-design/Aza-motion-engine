@@ -33,7 +33,7 @@
 ## Быстрый старт
 ```sh
 # 1. Проверить окружение (Node.js 20+, ffmpeg, Python 3)
-sh plugin/skills/santa-opuscar/scripts/setup.sh deps
+sh plugin/skills/aza-night-engine/scripts/setup.sh deps
 
 # 2. Установить Playwright для захвата кадров из браузера
 npm install -D playwright && npx playwright install chromium
